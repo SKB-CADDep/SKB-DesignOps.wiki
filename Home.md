@@ -5,7 +5,7 @@ Welcome to the SKB-DesignOps wiki!
 
 |  №  |  Проект  |  Описание  |  link  |
 |  ---  |  ---  |  ---  |  ---  |
-|  1  |  -  |  -  |  -  |
+|  1  |  Packing lists  |  Проект нацелен на оптимизацию процесса разработки, размещения и корректировки упаковочных листов для паровых турбин.  |  [link](https://github.com/users/RubcovVG/projects/1/views/1)  |
 |  2  |  -  |  -  |  -  |
 |  3  |  -  |  -  |  -  |
 |  4  |  Dig_doc  |  -  |  [link](https://github.com/users/RubcovVG/projects/4)  |
