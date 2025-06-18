@@ -4,7 +4,8 @@ Welcome to the SKB-DesignOps wiki!
 
 
 |  №  |  Проект  |  Описание  |  link  |
-|  1  |  ---  |  ---  |  ---  |
+|  ---  |  ---  |  ---  |  ---  |
+|  1  |  -  |  -  |  -  |
 |  2  |  -  |  -  |  -  |
 |  3  |  -  |  -  |  -  |
 |  4  |  Dig_doc  |  -  |  [link](https://github.com/users/RubcovVG/projects/4)  |
