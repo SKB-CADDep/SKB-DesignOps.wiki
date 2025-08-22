@@ -1,4 +1,5 @@
 Дела машин располагаются в следующей [папке](https://wnc.utz.ru/Windchill/app/#ptc1/tcomp/infoPage?ContainerOid=OR%3Awt.inf.library.WTLibrary%3A146203712&oid=OR%3Awt.folder.SubFolder%3A243975952&u8=1)
+
 Её можно открыть следующим образом
 1.	У строки Поиск нажимаете на стрелочку 
 <img width="228" height="71" alt="image" src="https://github.com/user-attachments/assets/9cadf39f-14da-4798-9fc6-35dcf5769750" />
